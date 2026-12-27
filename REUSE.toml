@@ -16,5 +16,5 @@ SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
 # LICENSES/LicenseRef-Unsplash.txt for attribution.
 [[annotations]]
 path = "wallpapers/**"
-SPDX-FileCopyrightText = "John Rodenn Castillo, John Towner, Jonny James, and Unsplash (monstera, source to confirm)"
+SPDX-FileCopyrightText = "John Rodenn Castillo, John Towner, Jonny James, Ashim D’Silva, and Unsplash (monstera, source to confirm)"
 SPDX-License-Identifier = "LicenseRef-Unsplash"
